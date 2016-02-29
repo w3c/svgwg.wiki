@@ -23,7 +23,8 @@ This does not include:
 
 ## Discussion of issues
 Discussion must occur in the github issue (of course).  
-Github discussions are archived in a w3c hosted mailing list (https://lists.w3.org/Archives/Public/public-svg-issues).
+Github discussions are archived in a w3c hosted mailing list (https://lists.w3.org/Archives/Public/public-svg-issues). This provides a back up as well as offline access for subscribers.
+It's possible to comment on github issues by replying to the issue email, though there have been some reports of emails not being linked to github accounts, so it's recommended to sign off such emails with your name.
 
 ## Issue lifecycle
 Labels are used to identify the scope and the current state of the issue.  
