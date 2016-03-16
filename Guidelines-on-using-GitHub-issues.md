@@ -21,6 +21,11 @@ This includes:
 This does not include:
 * Modifying the text of the posters message
 
+## What makes a good issue?
+In the text of the raised issue, describe only the problem to be solved.
+Further comments on the issue may provide potential solutions, if you have one in mind.
+Justification for why the problem should be solved should hopefully not be necessary, but can be provided in later comments if needed.
+
 ## Discussion of issues
 Discussion must occur in the GitHub issue (of course).  
 Github discussions are archived in a w3c hosted mailing list (https://lists.w3.org/Archives/Public/public-svg-issues). 
