@@ -25,6 +25,7 @@ This does not include:
 In the text of the raised issue, describe only the problem to be solved.
 Further comments on the issue may provide potential solutions, if you have one in mind.
 Justification for why the problem should be solved should hopefully not be necessary, but can be provided in later comments if needed.
+If you are having trouble isolating the issue, try asking for help on [www-svg](http://lists.w3.org/Archives/Public/www-svg/). 
 
 ## Discussion of issues
 Discussion must occur in the GitHub issue (of course).  
