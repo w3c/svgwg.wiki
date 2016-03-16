@@ -39,13 +39,18 @@ Labels are used to identify the scope and the current state of the issue.
 We have a [kanban board](https://waffle.io/w3c/svgwg) to track issue the lifecycle of issues.  
 
 Stages: 
-
-         +----------------->Proposal
+         +--------------------+
+         |                    |
+         |                    V
+         |        +-------->Proposal
+         |        |           |
+         +--> Need Data ----->|
          |                    | 
          |                    V 
      -> New -------------- Resolved -> Editing -> Closed
          |                      |                     ^
-         +----------------------+---------------------+
+         |                      V                     |
+         +---------------+----------------------------+
                          |
      *On Agenda*         +---> Future wish list
 
