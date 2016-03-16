@@ -1,20 +1,20 @@
-Welcome to the svgwg wiki!  
-Here's how we make use of github:
+In the past, the [www-svg](http://lists.w3.org/Archives/Public/www-svg/) mailing list was the location for all SVG spec related discussion.
+Now, the SVG working group prefer to use GitHub issues as a location for discussion and for tracking the progress of actions related to those issues.
+This wiki page outlines our preferred way of working.
 
 ## Handling issues:
-Discussion of issues on github is preferred over the www-svg mailing list.  
+Discussion of issues on GitHub is preferred over the [www-svg](http://lists.w3.org/Archives/Public/www-svg/) mailing list.  
 We have found that issues raised on the mailing list can be forgotten over time, with no action taken.  
-Github helps to address this as issues are labelled, tracked, and assigned to working group members.  
+GitHub helps to address this as issues are labelled, tracked, and can be assigned to working group members.  
 
-Issues should at least be labelled by spec and by chapter (if a multi-page spec).  
+Issues must at least be labelled by spec and by chapter (if a multi-page spec).  
 Other labels may be used to further group issues together and to track the state (see 'Issue lifecycle' below)
 
 ## Raising issues
 Each issue must refer to only one topic.  
-Ideally issues are raised directly on github.   
-If issues are raised on the mailing list they should be transferred onto github by a working group member and the list discussion ended with a pointer to the github issue.  
+Ideally issues are raised directly on GitHub, but if issues are raised on the mailing list they should be transferred onto GitHub by a working group member and the list discussion ended with a pointer to the GitHub issue.  
 
-Working group members should feel free to modify issues raised by non wg members to more clearly clarify what the issue is about and aid searching in future.  
+Working group members may feel free to modify issues raised by non wg members to more clearly clarify what the issue is about and aid searching in future.  
 This includes: 
 * Renaming the issue
 * changing/adding tags
@@ -22,9 +22,11 @@ This does not include:
 * Modifying the text of the posters message
 
 ## Discussion of issues
-Discussion must occur in the github issue (of course).  
-Github discussions are archived in a w3c hosted mailing list (https://lists.w3.org/Archives/Public/public-svg-issues). This provides a back up as well as offline access for subscribers.
-It's possible to comment on github issues by replying to the issue email, though there have been some reports of emails not being linked to github accounts, so it's recommended to sign off such emails with your name.
+Discussion must occur in the GitHub issue (of course).  
+Github discussions are archived in a w3c hosted mailing list (https://lists.w3.org/Archives/Public/public-svg-issues). 
+Note that [issue #57](https://github.com/w3c/svgwg/issues/57) is currently blocking the archiving of emails.
+This provides a back up as well as offline access for subscribers.
+It's possible to comment on github issues by replying to the issue email, though there have been some reports of emails not being linked to github accounts. It is highly recommended that authors sign off such emails with their name.
 
 ## Issue lifecycle
 Labels are used to identify the scope and the current state of the issue.  
