@@ -1,3 +1,8 @@
+# Host
+This meeting will be hosted by Mozilla at [their London office](https://www.mozilla.org/en-US/contact/spaces/london).
+For access, please check in with building reception at the ground floor. Access to the third floor Mozilla reception will be granted by the building.
+The meeting will not be catered.
+
 # Agenda
 ## Wednesday 20th. 9:00 arrive for 9:15 start
 * Identify and assign review items for observers
