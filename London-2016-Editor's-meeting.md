@@ -21,7 +21,7 @@ This telcon is tentatively planned so that issues requiring broader input can be
 * Review and discuss github issues, assign actions
 * Editing
 
-16:00
+16:00 to close
 * Review and discuss github issues, assign actions
 * Identify other tasks to be completed prior to CR, assign actions
 
