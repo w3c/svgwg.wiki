@@ -10,6 +10,7 @@ The meeting will not be catered.
 * Review co-ordinates chapter
 * Review chapter progress - identify issues in other chapters that need to be resolved (file github issues)
 * Review and discuss github issues, assign actions
+* Editing
 
 ## Thursday 21st. 9:00 start
 * Group reviews
