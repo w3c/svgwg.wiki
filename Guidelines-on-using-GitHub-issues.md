@@ -63,8 +63,8 @@ Stages:
 
 ## Closing issues
 Closed issues must reference a resolution and a commit where they exist.  
-The issue may be closed via a commit, or closed manually and a reference
-to a commit included in the comment.
+The issue may be closed via a commit, or closed manually and a [reference
+to a commit included in the comment](https://help.github.com/articles/autolinked-references-and-urls/#commit-shas).
 
 ## The www-svg mailing list
 The [www-svg](http://lists.w3.org/Archives/Public/www-svg/) mailing list will continue to exist and is a valid place for discussion of some topics. Philosophical discussions, uses of SVG, the direction of SVG, these are all good topics for the mailing list. In general, if the desired end result of a discussion is that some specific spec text is added or changed, then the discussion should be in a github issue.
