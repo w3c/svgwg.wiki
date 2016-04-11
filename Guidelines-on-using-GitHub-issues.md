@@ -63,7 +63,7 @@ Stages:
 
 ## Closing issues
 Closed issues must reference a resolution and a commit where they exist.  
-The issue may be closed via a commit, or closed manually and a [reference
+The [issue may be closed via a commit](https://help.github.com/articles/closing-issues-via-commit-messages/), or closed manually and a [reference
 to a commit included in the comment](https://help.github.com/articles/autolinked-references-and-urls/#commit-shas).
 
 ## The www-svg mailing list
