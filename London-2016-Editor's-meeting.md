@@ -14,7 +14,7 @@ Note that the meeting will not be catered.
 * Editing (9:00 - 11:00)
 * github issues (11:30 - 13:00)
 * github issues (14:00 - 16:00)
-* Editing (16:00 - 18:00)
+* Editing (16:30 - 18:00)
 
 21:30 to 22:30 - SVG working group telcon
 This telcon is planned so that issues requiring broader input can be discussed.
