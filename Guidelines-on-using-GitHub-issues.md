@@ -38,7 +38,7 @@ It's possible to comment on github issues by replying to the issue email, though
 Labels are used to identify the scope and the current state of the issue.  
 We have a [kanban board](https://waffle.io/w3c/svgwg) to track issue the lifecycle of issues.  
 
-Each issue should have one label from each of the following categories:
+Each issue must have one label from each of the following categories:
 * Specification
   * Filters
   * SVG Animations
@@ -69,11 +69,11 @@ Each issue should have one label from each of the following categories:
   * Linking chapter
   * Appendices
 * State
-  * Needs discussion - __Needs initial discussion to clarify the issue and potential solutions.__
-  * Needs resolution - __Some potential solutions identified. Working group needs to identify the preferred solution and make a formal resolution.__
-  * Needs editing - __Resolution has been reached, or the issue is purely editorial. Changes are required to the specification to close the issue.__
-  * Needs removal - __Spec work needed to remove the feature.__
-  * Needs data - __The working group doesn't have the required data to propose solutions.__
+  * Needs discussion - _Needs initial discussion to clarify the issue and potential solutions._
+  * Needs resolution - _Some potential solutions identified. Working group needs to identify the preferred solution and make a formal resolution._
+  * Needs editing - _Resolution has been reached, or the issue is purely editorial. Changes are required to the specification to close the issue._
+  * Needs removal - _Spec work needed to remove the feature._
+  * Needs data - _The working group doesn't have the required data to propose solutions._
 
 Other labels are optional:
 * On Agenda - For discussion at the next telcon.
