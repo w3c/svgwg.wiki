@@ -34,31 +34,59 @@ Note that [issue #57](https://github.com/w3c/svgwg/issues/57) is currently block
 This provides a back up as well as offline access for subscribers.
 It's possible to comment on github issues by replying to the issue email, though there have been some reports of emails not being linked to github accounts. It is highly recommended that authors sign off such emails with their name.
 
-## Issue lifecycle
+## Labelling issues
 Labels are used to identify the scope and the current state of the issue.  
 We have a [kanban board](https://waffle.io/w3c/svgwg) to track issue the lifecycle of issues.  
 
-Stages: 
+Each issue should have one label from each of the following categories:
+* Specification
+  * Filters
+  * SVG Animations
+  * SVG Integration
+  * SVG Mapping
+  * SVG Markers
+  * SVG Streaming
+  * SVG Strokes
+  * SVG 2
+  * SVG Parameters
+  * Accessibility
+* Chapter (for a multi page spec)
+  * Entire spec
+  * Introduction
+  * Rendering Model chapter
+  * Basic Data Types and Interfaces chapter
+  * Document structure chapter
+  * Styling chapter
+  * Geometry Properties chapter
+  * Co-ordinates chapter
+  * Paths chapter
+  * Basic shapes chapter
+  * Text chapter
+  * Embedded Content chapter
+  * Painting chapter
+  * Paint Servers chapter
+  * Scripting chapter
+  * Linking chapter
+  * Appendices
+* State
+  * Needs discussion - __Needs initial discussion to clarify the issue and potential solutions.__
+  * Needs resolution - __Some potential solutions identified. Working group needs to identify the preferred solution and make a formal resolution.__
+  * Needs editing - __Resolution has been reached, or the issue is purely editorial. Changes are required to the specification to close the issue.__
+  * Needs removal - __Spec work needed to remove the feature.__
+  * Needs data - __The working group doesn't have the required data to propose solutions.__
 
-         +--------------------+
-         |                    |
-         |                    V
-         |        +-------->Proposal
-         |        |           |
-         +--> Need Data ----->|
-         |                    | 
-         |                    V 
-     -> New -------------- Resolved -> Editing -> Closed
-         |                      |                     ^
-         |                      V                     |
-         +---------------+----------------------------+
-                         |
-     *On Agenda*         +---> Future wish list
+Other labels are optional:
+* On Agenda - For discussion at the next telcon.
+* Needs CSS WG - Something that should be discussed with the CSS WG
+* Outcome
+  * duplicate
+  * wontfix
+  * Future wish list
+* Meeting
+  * e.g. London2016
 
-'New' issues may go to closed as a result of discussion within the issue or at a telcon.  
-'Resolved issues' with no assignee may be picked up by anyone for editing.  
-'Proposal' must be used if an issue contains a proposal that hasn't been accepted.  
-'Editing' must only be used once a working group member has actually started editing the spec.  
+
+
 'On Agenda' is a special label that is used to request issues as discussion topics for the next telcon/f2f.  
 
 ## Closing issues
