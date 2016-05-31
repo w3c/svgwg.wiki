@@ -1,3 +1,4 @@
+_This list is incomplete._
 _I'd like to move this into a proper matrix where we can list implementer feedback and support, but for now here's a basic list of what is new in SVG 2._
 
 * audio and video elements in SVG.
