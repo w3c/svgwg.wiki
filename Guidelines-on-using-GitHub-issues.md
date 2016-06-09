@@ -15,9 +15,11 @@ Each issue must refer to only one topic.
 Ideally issues are raised directly on GitHub, but if issues are raised on the mailing list they should be transferred onto GitHub by a working group member and the list discussion ended with a pointer to the GitHub issue.  
 
 Working group members may feel free to modify issues raised by non wg members to more clearly clarify what the issue is about and aid searching in future.  
+
 This includes: 
 * Renaming the issue
-* changing/adding tags
+* changing/adding tags  
+
 This does not include:
 * Modifying the text of the posters message
 
