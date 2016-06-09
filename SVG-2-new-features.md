@@ -17,10 +17,23 @@ Graphical Features
 * Inclusion of audio and video elements
 * Mesh gradients
 * Hatch path paint server
-* Marker auto-start-reverse
-** Has implementations in Firefox, WebKit, Blink, and Inkscape
-* Complete overhaul of text layout
-** Todo: enumerate
+* Multiple paints for fill and stroke.
+* 'context-fill' and 'context-stroke' values for 'fill' and 'stroke'  
+    These allow, for example, markers to inherit the stroke color.
+* Marker auto-start-reverse  
+    Has implementations in Firefox, WebKit, Blink, and Inkscape
+* Complete overhaul of text layout  
+    * CSS based multi-line text.  
+        * Text wrapping given a fixed width/height.  
+        * Text in a shape.  
+    * Text-on-a-path changes:  
+        * Text on a shape.  
+        * Text on either side of a path.  
+    * Todo: Add more
+* Font features (alternative glyphs, etc.)
+* Path features:  
+    * Auto-closing paths.  
+    * New line joins (miter-clip, arcs)
 * z-index support
 * SVG Root and foreignObject are no longer overflow:hidden by default
 * Allow scroll bars to be shown for overflow:auto in special cases
