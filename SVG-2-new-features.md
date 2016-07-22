@@ -13,7 +13,7 @@ Markup Changes
 * Add crossorigin attribute to the image and script elements
 
 
-Graphical Features
+Document Features
 * Inclusion of audio and video elements
 * Mesh gradients
 * Hatch path paint server
@@ -38,3 +38,4 @@ Graphical Features
 * SVG Root and foreignObject are no longer overflow:hidden by default
 * Allow scroll bars to be shown for overflow:auto in special cases
 * Allow scroll bars when overflow:scroll is set on svg elements
+* Use elements defined in terms of Web Components
