@@ -32,10 +32,6 @@ This list:
     * CSS based multi-line text:
         * Text wrapping given a fixed width/height using inline-size.  
         * Text in a shape using the shape-inside and shape-subtract properties
-    * Text-on-a-path changes:  
-        * Text on a shape.  
-        * Text on either side of a path.  
-    * Todo: Add more
 * Text on a path changes:
   * allow textPath element to directly specify path data through the path attribute
   * Allow referencing basic shapes from textPath element
