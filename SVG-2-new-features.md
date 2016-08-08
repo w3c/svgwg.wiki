@@ -6,7 +6,7 @@ This list:
 * Tries to describe new features and new behaviours
 * Does not list features moved from one SVG spec to another (e.g. SVG Tiny 1.2 to SVG 2)
 
-### New graphics features
+## New graphics features
 * Mesh gradient shape element (<a href="https://svgwg.org/svg2-draft/shapes.html#MeshElement">'mesh'</a>) and paint server (<a href="https://svgwg.org/svg2-draft/pservers.html#MeshGradientElement">'meshgradient'</a>)
 * <a href="https://svgwg.org/svg2-draft/pservers.html#HatchElement">'hatch'</a> element - a new paint server for generating hatches with SVG paths
 * 'context-fill' and 'context-stroke' values for <a href="https://svgwg.org/svg2-draft/painting.html#TermFill"><a href="https://svgwg.org/svg2-draft/painting.html#FillProperty">'fill'</a></a> and <a href="https://svgwg.org/svg2-draft/painting.html#TermStroke"><a href="https://svgwg.org/svg2-draft/painting.html#StrokeProperty">'stroke'</a></a>
@@ -25,7 +25,7 @@ This list:
 * Allow control of the radius of focal <a href="https://svgwg.org/svg2-draft/shapes.html#CircleElement">'circle'</a> on the <a href="https://svgwg.org/svg2-draft/pservers.html#RadialGradientElement">'radialGradient'</a> element
 * extend getBBox() method of <a href="https://svgwg.org/svg2-draft/types.html#InterfaceSVGGraphicsElement">'SVGGraphicsElement'</a> with an argument that controls inclusion of the fill or the stroke
 
-### Text changes
+## Text changes
 * CSS based multi-line text for <a href="https://svgwg.org/svg2-draft/text.html#TermTextContentElement">'text content elements'</a>:
   1. text area is contrained using <a href="https://svgwg.org/svg2-draft/text.html#InlineSizeProperty">'inline-size'</a>
   2. SVG creates a <a href="https://svgwg.org/svg2-draft/text.html#TermContentArea">'content area'</a> and defers to CSS to perform layout within that area
@@ -40,7 +40,7 @@ This list:
 * support ::first-letter & ::first-line pseudo selectors on <a href="https://svgwg.org/svg2-draft/text.html#TextElement">'text'</a> element
 * WOFF font support now required
 
-### Use element changes
+## Use element changes
 * <a href="https://svgwg.org/svg2-draft/struct.html#UseElement">'use'</a> element now defined in terms of Web Components
   * <a href="https://svgwg.org/svg2-draft/struct.html#UseElement">'use'</a> elements may now reference an entire document
   * <a href="https://svgwg.org/svg2-draft/struct.html#UseElement">'use'</a> element <a href="https://svgwg.org/svg2-draft/struct.html#TermShadowTree">'shadow tree'</a> now consist of actual <a href="https://svgwg.org/svg2-draft/types.html#InterfaceSVGElement">'SVGElement'</a> objects in a proper
@@ -54,15 +54,15 @@ This list:
   * The shadow tree has scoped stylesheets.
   * Symbol elements can have <a href="https://svgwg.org/svg2-draft/geometry.html#XProperty">'x'</a>/<a href="https://svgwg.org/svg2-draft/geometry.html#YProperty">'y'</a>/<a href="https://svgwg.org/svg2-draft/geometry.html#Sizing">'width'</a>/<a href="https://svgwg.org/svg2-draft/geometry.html#Sizing">'height'</a> properties.
 
-### Accessibility
+## Accessibility
 * Include WAI-ARIA attributes and define semantics
 * Change role mapping for the ‘a’ element to depend on whether it is actually a valid link.
 
-### Internationalisation
+## Internationalisation
 * ordering of 'systemLanguage' preferences follows SMIL allowReorder definition
 * Add 'lang' attribute to replace xml:lang'
 
-### Interactivity
+## Interactivity
 * Require user agents that support <a href="https://svgwg.org/specs/integration#processing-modes">'interaction'</a> to include :focus and ::selection styles.
 * 'clip' and <a href="https://svgwg.org/svg2-draft/render.html#OverflowAndClipProperties">'overflow'</a> no longer ignored when SVG document referenced via <a href="https://svgwg.org/svg2-draft/embedded.html#ImageElement">'image'</a>
 * Allow <a href="https://svgwg.org/svg2-draft/coords.html#TermBoundingBox">'bounding box'</a> area to be used for <a href="https://svgwg.org/svg2-draft/interact.html#PointerEventsProperty">'pointer-events'</a> via the 'bounding-box' value
@@ -77,7 +77,7 @@ This list:
 * Add left|middle|center keywords for 'refX' and 'refY' attributes
 * Allow <a href="https://svgwg.org/svg2-draft/painting.html#TermPaintServerElement">'paint server elements'</a> and <a href="https://svgwg.org/svg2-draft/painting.html#MarkerElement"><a href="https://svgwg.org/svg2-draft/painting.html#Markers"><a href="https://svgwg.org/svg2-draft/painting.html#MarkerProperty">'marker'</a></a></a> elements to descend from <a href="https://svgwg.org/svg2-draft/shapes.html#TermShapeElement">'shapes'</a> and be referenced through child(n)
 
-### Synchronise with other tech (e.g. HTML)
+## Synchronise with other tech (e.g. HTML)
 * Add additional attributes to the <a href="https://svgwg.org/svg2-draft/linking.html#AElement">'a'</a> element to synchronise with HTML
 * Added 'tabindex' attribute
 * Update requirements for ‘id’ values to harmonize with HTML
@@ -89,7 +89,7 @@ This list:
 * Add 'crossorigin' attribute to the <a href="https://svgwg.org/svg2-draft/embedded.html#ImageElement">'image'</a> and <a href="https://svgwg.org/svg2-draft/interact.html#ScriptElement">'script'</a> elements
 * Inclusion of HTML <a href="https://svgwg.org/svg2-draft/embedded.html#HTMLElements">'audio'</a>, <a href="https://svgwg.org/svg2-draft/embedded.html#HTMLElements">'video'</a>, <a href="https://svgwg.org/svg2-draft/embedded.html#HTMLElements">'iframe'</a>, <a href="https://svgwg.org/svg2-draft/embedded.html#HTMLElements"><a href="https://svgwg.org/svg2-draft/coords.html#TermCanvas">'canvas'</a></a>, 'source', and 'track' elements
 
-### Promote attributes to presentation attributes
+## Promote attributes to presentation attributes
 * Made many attributes <a href="https://svgwg.org/svg2-draft/styling.html#TermPresentationAttribute">'presentation attributes'</a>:
   * <a href="https://svgwg.org/svg2-draft/paths.html#DProperty">'d'</a>
   * what else?
@@ -101,12 +101,12 @@ This list:
   * <a href="https://svgwg.org/svg2-draft/struct.html#SVGElement">'svg'</a>, <a href="https://svgwg.org/svg2-draft/shapes.html#RectElement">'rect'</a>, image, <a href="https://svgwg.org/svg2-draft/embedded.html#ForeignObjectElement">'foreignObject'</a>: <a href="https://svgwg.org/svg2-draft/geometry.html#XProperty">'x'</a>, <a href="https://svgwg.org/svg2-draft/geometry.html#YProperty">'y'</a>, <a href="https://svgwg.org/svg2-draft/geometry.html#Sizing">'width'</a>, <a href="https://svgwg.org/svg2-draft/geometry.html#Sizing">'height'</a>
 * Support many properties defined by other specifications (list?)
 
-### Other Visual changes from SVG 1.1
+## Other Visual changes from SVG 1.1
 * inner <a href="https://svgwg.org/svg2-draft/struct.html#SVGElement">'svg'</a> elements and <a href="https://svgwg.org/svg2-draft/embedded.html#ForeignObjectElement">'foreignObject'</a> elements are no longer have <a href="https://svgwg.org/svg2-draft/render.html#OverflowAndClipProperties">'overflow'</a> hidden by default
 * <a href="https://svgwg.org/svg2-draft/struct.html#SVGElement">'svg'</a> root elements and <a href="https://svgwg.org/svg2-draft/embedded.html#ForeignObjectElement">'foreignObject'</a> no longer have <a href="https://svgwg.org/svg2-draft/render.html#OverflowAndClipProperties">'overflow'</a> hidden by default
 * Allow scroll bars to be shown for <a href="https://svgwg.org/svg2-draft/render.html#OverflowAndClipProperties">'overflow'</a> auto in special cases
 
-### Removed
+## Removed
 * Remove DTD
 * Removed SVG Fonts
 * Removed externalResourcesRequired attribute
