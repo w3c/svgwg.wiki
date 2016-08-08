@@ -1,4 +1,3 @@
-
 _I'd like to move this into a proper matrix where we can list implementer feedback and support, but for now here's a basic list of what is new in SVG 2._
 
 _Note: this list is now mostly complete, but is still being tidied up_
@@ -8,7 +7,7 @@ This list:
 * Does not list features moved from one SVG spec to another (e.g. SVG Tiny 1.2 to SVG 2)
 
 ### New graphics features
-* Mesh gradient shape element and paint server
+* Mesh gradient shape element (<a href="shapes.html#MeshElement">'mesh'</a>) and paint server (<a href="pservers.html#MeshGradientElement">'meshgradient'</a>)
 * Hatch path paint server
 * 'context-fill' and 'context-stroke' values for 'fill' and 'stroke'
   These allow, for example, markers to inherit the stroke color.
@@ -32,6 +31,10 @@ This list:
     * CSS based multi-line text:
         * Text wrapping given a fixed width/height using inline-size.  
         * Text in a shape using the shape-inside and shape-subtract properties
+    * Text-on-a-path changes:  
+        * Text on a shape.  
+        * Text on either side of a path.  
+    * Todo: Add more
 * Text on a path changes:
   * allow textPath element to directly specify path data through the path attribute
   * Allow referencing basic shapes from textPath element
@@ -67,13 +70,13 @@ This list:
 
 ### Interactivity
 * Require interactive user agents to include :focus and ::selection styles.
-* clip and overflow no longer ignored when SVG document referenced via 'image'
+* clip and overflow no longer ignored when SVG document referenced via <a href="embedded.html#ImageElement">'image'</a>
 * Allow bounding box are to be used for pointer-events via the 'bounding-box' value
 * Replace SVG specific events with common equivalents
 
 ## Document structure changes
-* unknown elements are treated as a 'g' or 'tspan' element
-* Allow the 'script' element anywhere
+* unknown elements are treated as a <a href="struct.html#GElement">'g'</a> or <a href="text.html#TextElement">'tspan'</a> element
+* Allow the <a href="interact.html#ScriptElement">'script'</a> element anywhere
 * Allow 'animation elements' to be descended from the view element
 * Allow the 'pathLength' attribute on all basic shapes
 * Add 'text-decoration-fill' and 'text-decoration-stroke' properties
