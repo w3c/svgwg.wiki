@@ -1,3 +1,7 @@
+_Do not edit this page directly. Instead, see https://github.com/nikosandronikos/svg2-info/tree/master_
+
+***
+
 _I'd like to move this into a proper matrix where we can list implementer feedback and support, but for now here's a basic list of what is new in SVG 2._
 
 _Note: this list is now mostly complete, but is still being tidied up_
