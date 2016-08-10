@@ -1,4 +1,4 @@
-_Do not edit this page directly. Instead, see https://github.com/nikosandronikos/svg2-info/tree/master_
+_Do not edit this page directly. Instead, see https://github.com/nikosandronikos/svg2-info_
 
 ***
 
