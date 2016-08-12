@@ -50,7 +50,7 @@ No difference between modes.
 No.
 
 3.16. Does this specification have a "Security Considerations" and "Privacy Considerations" section?
-Yes. https://svgwg.org/svg2-draft/single-page.html#mimereg-mime-registration
+Yes. https://svgwg.org/svg2-draft/mimereg.html#mime-registration
 
 3.17. Does this specification allow downgrading default security characteristics?
 SVG supports CORS features based on the definition of HTML and so can be affected by sand-boxing.
