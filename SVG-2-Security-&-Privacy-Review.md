@@ -10,11 +10,10 @@ No.
 No.
 
 3.4. Does this specification expose persistent, cross-origin state to the web?
-Potentially via language preference. A language preference can be determined
-relative to other languages.
+No.
 
 3.5. Does this specification expose any other data to an origin that it doesn’t currently have access to?
-No.
+No. SVG allows CORS, but only in a manner consistent with HTML.
 
 3.6. Does this specification enable new script execution/loading mechanisms?
 No. SVG allows script through common methods, but defines no new mechanisms.
@@ -26,7 +25,10 @@ No.
 No.
 
 3.9. Does this specification allow an origin access to aspects of a user’s local computing environment?
-Yes - Language preferences via the switch element.
+Yes:
+1. Language preferences via the systemLanguage attribute
+2. User agent feature support via requiredExtensions attribute
+3. Video and audio codec support via 'video' and 'audio' elements
 
 3.10. Does this specification allow an origin access to other devices?
 No.
@@ -38,10 +40,11 @@ No.
 No.
 
 3.13. Does this specification distinguish between behavior in first-party and third-party contexts?
-No.
+SVG restricts the capabilities of documents referenced as a resource compared to the same document accessed directly.
+See https://svgwg.org/svg2-draft/conform.html#resource-document-mode.
 
 3.14. How should this specification work in the context of a user agent’s "incognito" mode?
-No discernable difference between modes.
+No difference between modes.
 
 3.15. Does this specification persist data to a user’s local device?
 No.
@@ -50,3 +53,4 @@ No.
 Yes. https://svgwg.org/svg2-draft/single-page.html#mimereg-mime-registration
 
 3.17. Does this specification allow downgrading default security characteristics?
+SVG supports CORS features based on the definition of HTML and so can be affected by sand-boxing.
