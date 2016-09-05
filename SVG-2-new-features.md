@@ -4,8 +4,6 @@ _Do not edit this page directly. Instead, see https://github.com/nikosandronikos
 
 _I'd like to move this into a proper matrix where we can list implementer feedback and support, but for now here's a basic list of what is new in SVG 2._
 
-_Note: this list is now mostly complete, but is still being tidied up_
-
 This list:
 * Tries to describe new features and new behaviours
 * Does not list features moved from one SVG spec to another (e.g. SVG Tiny 1.2 to SVG 2, SVG 1.1 to CSS Masking Level 1)
