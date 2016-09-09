@@ -6,6 +6,7 @@ Add agenda requests after this comment block. Please give a little background, i
 -->
 
 ## Agenda
+### Thursday
 Morning:
 * Implementation plans.
   Before TPAC, we'll try to prepare an overview of the new features of SVG 2,
