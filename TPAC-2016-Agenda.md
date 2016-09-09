@@ -28,3 +28,6 @@ Afternoon:
   * Discuss what the next charter of the SVG WG will include
     (svg or general graphics wg?)
   * Approach to writing SVG 3 (i.e. start from scratch and rewrite)
+
+### Friday
+No meeting planned
