@@ -1,9 +1,8 @@
 ## Agenda Requests
 _Please add agenda requests here, the chair will add them to the agenda below._
 <!-- Format for agenda requests
+Add agenda requests after this comment block. Please give a little background, including the expected outcome of the discussion.
 * Topic (requestor)
-
-
 -->
 
 ## Agenda
