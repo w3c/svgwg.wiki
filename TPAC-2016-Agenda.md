@@ -17,9 +17,7 @@ Morning:
   * how best to test
 
 Afternoon:
-* Testing
-  Nikos and Doug will attend other testing sessions during the week. Then, we'll
-  try to get some of the testing experts to join the SVG WG for this session
+* Testing - Nikos and Doug will attend other testing sessions during the week. We'll try to organise a group discussion with testing experts and the SVG WG. _Note: [Web platform test discussions](https://www.w3.org/wiki/TPAC2016/WebPlatformTests) are planned for Thursday and Friday, which makes scheduling with our discussions difficult._
   * Plans for test suite structure
   * Plans for acheiving full test coverage
 * Joint specs (especially SVG 2 dependencies)
