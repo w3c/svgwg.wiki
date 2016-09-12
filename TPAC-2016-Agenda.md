@@ -1,4 +1,4 @@
-The SVG working group is meeting on Thursday 22nd September.
+The SVG working group is meeting at [TPAC](https://www.w3.org/2016/09/TPAC/) on [Thursday 22nd September](https://www.w3.org/2016/09/TPAC/schedule.html#thu).
 Room 1.13, First Floor.
 
 ## Agenda Requests
