@@ -1,3 +1,6 @@
+The SVG working group is meeting on Thursday 22nd September.
+Room 1.13, First Floor.
+
 ## Agenda Requests
 _Please add agenda requests here, the chair will add them to the agenda below._
 <!-- Format for agenda requests
