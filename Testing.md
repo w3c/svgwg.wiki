@@ -9,6 +9,13 @@ Within each chapter directory:
 * 'reftest' directory containing reference tests
 * 'scripted' directory containing testharness.js script tests
 
+## Shepherd
+Do we use Shepherd? What do we get out of using Shepherd?
+It looks like:
+* widgets for specs indicating test results
+* a way for users to access and execute tests via the spec 
+* a management interface (less useful now web-platform-tests is hosted on Github?)
+
 ## Contributing tests
 See https://github.com/w3c/web-platform-tests/#contributing
 
