@@ -1,5 +1,8 @@
 The test suite for SVG 2 is hosted at https://github.com/w3c/web-platform-tests/tree/master/svg
 
+This page is a collation of the information regarding the SVG 2 test suite.
+Discussion on the creation of the test suite is happening in https://github.com/w3c/svgwg/issues/269.
+
 ## Test suite structure
 Within the svg web-platform-tests/svg directory:
 * One directory per chapter
