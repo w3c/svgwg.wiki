@@ -4,24 +4,20 @@ The SVG 2 test suite will be hosted in Web Platform Tests.
 ## Web Platform Tests
 Web Platform Tests is a massive repository of W3C tests. The aim is to bring all
 tests into one place so they can be used by everyone rather than each
-implementation having their own test sets.
+implementation having their own test suites.
 
 Web Platform Tests (WPT) is, by design, very focused on web platform
 implementations (i.e. browsers). Tools, such as image editors, that don't
 implement the full stack of web platform technologies may run into problems
-trying to run the tests additional bespoke steps.
+trying to run the tests and require additional bespoke steps.
 
 WPT is hosted on Github:
 https://github.com/w3c/web-platform-tests
 
-Currently has 172 PRs - this seems bad
-
 ## How to get a copy and submit tests 
 1. Fork the web-platform-test repository
 2. Clone locally onto your machine to make changes
-
 3. After making changes, submit a Pull Request to web-platform-tests
-
 4. To keep your fork in sync with the upstream repository
    https://help.github.com/articles/syncing-a-fork/
    1. Configure a remote that points to the upstream repository
@@ -32,10 +28,10 @@ Currently has 172 PRs - this seems bad
       From local `master`: `git merge upstream/master`
 
 ## Reviewing tests
-The SVG WG will review tests, but tests may be reviewed by anyone with access,
+The SVG WG will review tests, but tests may be reviewed by anyone with access
 who thinks they are capable. This makes it difficult to set strong guidelines
 on what the test format should be, unless that guideline is in line with
-guidelines fro the entire repository.
+the guidelines for the entire repository.
 
 ## Test suite structure
 Tests are stored within web-platform-tests in
@@ -56,7 +52,7 @@ See http://testthewebforward.org/docs/css-naming.html
 The following naming convention should be used as a guide:
 `web-platform-tests/svg/{chapter}/{element}-{attribute}-###.svg`
 
-`###` is a zero filled starting at 001 and ascending as high as needed to
+`###` is a zero filled number starting at 001 and ascending as high as needed to
 implement all required tests for that feature.
 
 '-manual' added to the end of the name means the test is a manual test
@@ -79,28 +75,24 @@ E.g.:
 
 We don't want to force metadata, for the following reasons:
 * We want the bar to submitting tests to be as low as possible.
-  If someone has a test for another implementation, we don't want to make them
-  do a lot of work to submit it to WPT.
-* It may not be SVG WG members who review tests, we don't want to complicate
-  the review process
+  If someone has a test from some other test suite, we don't want to make them do a lot of work to submit it to WPT.
+* It may not be SVG WG members who review tests, we don't want to complicate the review process
 
 Having said that, some additional information beyond what's present in the file
-name may be useful, in this case we encourage a short description.  In
-addition, a link to the specifcation that states the assertion being tested is
-always useful.
+name may be useful, so we do encourage a short description and a link to the point in the specification that states the assertion being tested is.
 
-As such, we do encourage the following metadata:
-* `<link rel="help" href="${5:Link to tested section}">`
-* `<meta name="assert" content="${8:Description of what you're trying to test}">`
+This metadata should be supplied using the following elements, which are in the HTML namespace (so declare the namespace in your root SVG element):
+* `<html:link rel="help" href="${5:Link to tested section}">`
+* `<html:meta name="assert" content="${8:Description of what you're trying to test}">`
 
 ### Reftests
 See http://testthewebforward.org/docs/reftests.html
 
 The preferred test format. A reftest consists of a test case and a reference.
-The reference is not an image, it is an alternative reprsentation of the visual
-output of the test that can be rendered by the user agent and compared to the
+The reference is not an image, it is an alternative representation of the visual
+output of the test that can be rendered by the user agent itself, and compared to the
 test rendering.
-The reference must use different features to acheive the result (usually
+The reference must use different features to achieve the result (usually
 features that are simpler and well tested elsewhere).
 We prefer SVG references to allow non browser implementations (e.g. InkScape)
 to render the reference for comparison.
@@ -119,12 +111,10 @@ Templates:
 http://testthewebforward.org/docs/test-templates.html
 
 ### Manual test
-* The recommended way to test fundamental features, which can later be
-  compared to as references for more complex features
+* The recommended way to test the fundamental basic features of SVG (e.g. rendering a rect, rendering a path) that will be used as references for the more complex features
 * For things like animation that need to be manually checked
 * Probably won't be run very often
-* SVG 1.1 tests are currently included as manual tests - we want to convert
-  these to reftests
+* SVG 1.1 tests are currently included as manual tests - we want to mostly convert these to reftests
 
 ## Running tests
 See https://github.com/w3c/web-platform-tests/blob/master/README.md
