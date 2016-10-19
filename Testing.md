@@ -97,13 +97,13 @@ This metadata should be supplied using the following elements, which are in the 
 See http://testthewebforward.org/docs/reftests.html
 
 The preferred test format. A reftest consists of a test case and a reference.
-The reference is not an image, it is an alternative representation of the visual
+We prefer SVG test files and SVG references where possible, as this allows non browser implementations (e.g. InkScape)
+to use the tests.
+The reference is not an image file, it is an alternative representation of the visual
 output of the test that can be rendered by the user agent itself, and compared to the
 test rendering.
 The reference must use different features to achieve the result (usually
 features that are simpler and well tested elsewhere).
-We prefer SVG references to allow non browser implementations (e.g. InkScape)
-to render the reference for comparison.
 
 Templates:
 http://testthewebforward.org/docs/test-templates.html
