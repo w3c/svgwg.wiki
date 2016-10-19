@@ -27,6 +27,14 @@ https://github.com/w3c/web-platform-tests
    3. Merge changes from `upstream/master` to local `master`.
       From local `master`: `git merge upstream/master`
 
+### Lint tests prior to submission
+There is a `lint` tool in the root directory of web-platform-tests.
+It is not totally intuitive how the tool works; If you pass a path, the path name is tested, not the files within that directory. Therefore, you have to pass the file name of the single file you want to test.
+Or, to test all the SVG files you can do:
+```
+find svg | xargs ./lint
+```
+
 ## Reviewing tests
 The SVG WG will review tests, but tests may be reviewed by anyone with access
 who thinks they are capable. This makes it difficult to set strong guidelines
