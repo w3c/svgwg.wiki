@@ -137,10 +137,10 @@ questions we might have.
 ### Shepherd
 Shepherd is a test suite manager that includes issue tracking, etc.
 The functionality of Shepherd has been replaced by Github and the SVG WG
-will not be using Shepherd.
+will not be using Shepherd for managing test issues or reviewing.
 
 ### How Bikeshed integrates with Shepherd
-Bikeshed uses the Shepherd API to discover CSS test suites. It then injects
+Bikeshed uses the Shepherd API to discover CSS test suites in WPT. It then injects
 some script that adds annotations to the spec listing test results at
 each section heading where tests are present in the test suite.
 This relies on the `rel=help` link.
