@@ -106,7 +106,7 @@ The reference must use different features to achieve the result (usually
 features that are simpler and well tested elsewhere).
 
 Templates:
-http://testthewebforward.org/docs/test-templates.html
+https://web-platform-tests.org/appendix/test-templates.html
 
 ### testharness.js
 The test format when the result can be verified using Javascript:
