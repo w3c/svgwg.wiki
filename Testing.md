@@ -12,7 +12,7 @@ implement the full stack of web platform technologies may run into problems
 trying to run the tests and require additional bespoke steps.
 
 WPT is hosted on Github:
-https://github.com/w3c/web-platform-tests
+https://github.com/web-platform-tests/wpt
 
 ## How to get a copy and submit tests 
 1. Fork the web-platform-test repository
