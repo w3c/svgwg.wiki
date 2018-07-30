@@ -143,7 +143,8 @@ will not be using Shepherd.
 Bikeshed uses the Shepherd API to discover CSS test suites. It then injects
 some script that adds annotations to the spec listing test results at
 each section heading where tests are present in the test suite.
+This relies on the `rel=help` link.
 
-https://drafts.csswg.org/css-text-3/ does this.
-Many other CSS specs appear not to - even though they may use bikeshed.
+Most CSS specs now use this.
+The injected script no longer needs to be removed when publishing to /TR.
 
