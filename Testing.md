@@ -116,7 +116,7 @@ The test format when the result can be verified using Javascript:
 * Can't be run with the file: protocol because link must be to /resources/testharness.js
 
 Templates:
-http://testthewebforward.org/docs/test-templates.html
+https://web-platform-tests.org/appendix/test-templates.html
 
 ### Manual test
 * The recommended way to test the fundamental basic features of SVG (e.g. rendering a rect, rendering a path) that will be used as references for the more complex features
