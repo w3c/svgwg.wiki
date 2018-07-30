@@ -94,7 +94,7 @@ This metadata should be supplied using the following elements, which are in the 
 * `<html:meta name="assert" content="${8:Description of what you're trying to test}">`
 
 ### Reftests
-See http://testthewebforward.org/docs/reftests.html
+See https://web-platform-tests.org/writing-tests/reftests.html
 
 The preferred test format. A reftest consists of a test case and a reference.
 We prefer SVG test files and SVG references where possible, as this allows non browser implementations (e.g. InkScape)
